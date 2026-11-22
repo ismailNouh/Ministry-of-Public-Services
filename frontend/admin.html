@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin | Ministry of Public Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<main id="loginView" class="login-wrap">
+  <form id="loginForm" class="card login-card">
+    <h1>Admin sign in</h1>
+    <label>Email<input name="username" type="email" required autocomplete="username"></label>
+    <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+    <button class="btn" type="submit">Sign in</button>
+    <p class="status" id="loginStatus" role="status" aria-live="polite"></p>
+    <a href="./index.html">← Back to website</a>
+  </form>
+</main>
+
+<!-- APP -->
+<div id="appView" hidden>
+  <header class="bar">
+    <strong>Ministry CMS</strong>
+    <span id="whoami"></span>
+    <button class="btn ghost" id="logoutBtn" type="button">Sign out</button>
+  </header>
+  <div class="layout">
+    <nav class="side" id="tabs" aria-label="Sections"></nav>
+    <main class="content">
+      <div class="toolbar">
+        <h2 id="viewTitle"></h2>
+        <button class="btn" id="newBtn" type="button" hidden>+ New</button>
+      </div>
+      <p class="status" id="viewStatus" role="status" aria-live="polite"></p>
+      <div id="editor" hidden></div>
+      <div id="view"></div>
+    </main>
+  </div>
+</div>
+
+<script src="./api.js"></script>
+<script src="./admin.js"></script>
+</body>
+</html>

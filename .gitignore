@@ -1,0 +1,7 @@
+.env
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+__pycache__/
+*.db
+.pytest_cache/

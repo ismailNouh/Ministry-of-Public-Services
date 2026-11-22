@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ministry of Public Services | Somaliland</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official website of the Ministry of Public Services, Republic of Somaliland.">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="top-header">
+  <div class="brand">
+    <img src="./Somaliland logo.webp" class="logo" alt="Somaliland coat of arms">
+    <div>
+      <p class="site-title">Ministry of Public Services</p>
+      <p>Republic of Somaliland</p>
+    </div>
+  </div>
+  <img src="./Flag.webp" class="flag" alt="Flag of Somaliland">
+</header>
+
+<!-- NAV -->
+<nav class="navbar" aria-label="Main">
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#departments">Departments</a>
+    <a href="#services">Services</a>
+    <a href="#news">News</a>
+    <a href="#media">Media</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero-modern">
+  <div class="hero-content">
+    <div class="hero-text">
+      <span class="hero-badge">Committed to Excellence</span>
+      <h1>Serving the Nation<br><span>with Integrity</span></h1>
+      <p>
+        The Ministry of Public Services is committed to delivering efficient,
+        transparent, and citizen-focused public administration that supports
+        national development and good governance.
+      </p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn-primary">Our Services</a>
+        <a href="#about" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+
+    <!-- Live counts from the API (no invented figures) -->
+    <div class="hero-stats">
+      <div class="stat-card"><h2 data-stat="departments">–</h2><p>Departments</p></div>
+      <div class="stat-card"><h2 data-stat="services">–</h2><p>Online Services</p></div>
+      <div class="stat-card"><h2 data-stat="news">–</h2><p>News Posts</p></div>
+      <div class="stat-card"><h2 data-stat="forms">–</h2><p>Downloadable Forms</p></div>
+    </div>
+  </div>
+  <div class="scroll-down" aria-hidden="true">↓</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+  <div class="about-header">
+    <h2>About the Ministry</h2>
+    <p>
+      The Ministry of Public Services is a central institution responsible
+      for strengthening public administration, civil service reform and
+      institutional development across the Republic of Somaliland.
+    </p>
+  </div>
+
+  <div class="about-content">
+    <div class="about-text">
+      <h3>Who We Are</h3>
+      <p>
+        The Ministry plays a critical role in building a professional,
+        transparent and accountable public service. Through policy
+        development, capacity building and digital transformation,
+        the Ministry ensures effective service delivery to citizens.
+      </p>
+      <h3>Our Mandate</h3>
+      <ul>
+        <li>✔ Civil service management and reform</li>
+        <li>✔ Policy formulation and institutional development</li>
+        <li>✔ Public sector training and capacity building</li>
+        <li>✔ Digital government and e-services</li>
+      </ul>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card"><h4>Vision</h4><p>A professional, efficient and transparent public service that serves all citizens equally.</p></div>
+      <div class="about-card"><h4>Mission</h4><p>To strengthen government institutions through innovation, reform and digital transformation.</p></div>
+      <div class="about-card"><h4>Core Values</h4><p>Integrity, accountability, professionalism and national service.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments" class="section light">
+  <h2 class="section-title">Government Departments</h2>
+  <p class="section-desc">
+    The Ministry operates through specialized departments to ensure
+    efficient public service delivery and institutional development.
+  </p>
+  <div class="dept-grid" id="deptGrid" aria-live="polite">
+    <p class="empty">Loading…</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <h2 class="section-title">Citizen Services</h2>
+  <p class="section-desc">Submit a request online and keep your reference number to follow up with the Ministry.</p>
+  <div class="dept-grid" id="serviceGrid" aria-live="polite"><p class="empty">Loading…</p></div>
+
+  <h3 class="sub-title">Downloadable Forms</h3>
+  <ul class="form-list" id="formList"><li class="empty">Loading…</li></ul>
+</section>
+
+<!-- NEWS -->
+<section id="news" class="section light">
+  <h2 class="section-title">Latest News</h2>
+  <p class="section-desc">Announcements and updates from the Ministry.</p>
+  <div class="news-grid" id="newsGrid" aria-live="polite"><p class="empty">Loading…</p></div>
+</section>
+
+<!-- MEDIA -->
+<section id="media" class="media-section">
+  <div class="media-header">
+    <h2>Media</h2>
+    <p>Official videos and photos of government activities and institutional development.</p>
+    <span class="media-line"></span>
+  </div>
+
+  <div class="media-block">
+    <h3>▶ Official Videos</h3>
+    <div class="video-grid" id="videoGrid"><p class="empty">Loading…</p></div>
+  </div>
+
+  <div class="media-block">
+    <h3>🖼 Photo Gallery</h3>
+    <div class="gallery-grid" id="galleryGrid"><p class="empty">Loading…</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section light">
+  <h2 class="section-title">Contact Us</h2>
+  <p class="section-desc">Send a message to the Ministry. We read every message.</p>
+  <form id="contactForm" class="form-card" novalidate>
+    <div class="row">
+      <label>Full name<input name="name" required minlength="2" maxlength="120" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required maxlength="255" autocomplete="email"></label>
+    </div>
+    <div class="row">
+      <label>Phone (optional)<input name="phone" maxlength="40" autocomplete="tel"></label>
+      <label>Subject<input name="subject" required minlength="3" maxlength="200"></label>
+    </div>
+    <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="5000"></textarea></label>
+    <button class="btn-primary" type="submit">Send message</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<!-- SERVICE REQUEST / NEWS MODAL -->
+<dialog id="modal" class="modal">
+  <button class="modal-close" aria-label="Close" type="button">✕</button>
+  <div id="modalBody"></div>
+</dialog>
+
+<!-- FOOTER -->
+<footer class="gov-footer">
+  <div class="footer-container">
+    <div class="footer-box">
+      <img src="./Somaliland logo.webp" class="footer-logo" alt="">
+      <h3>Ministry of Public Services</h3>
+      <p>Republic of Somaliland<br>Serving the Nation with Integrity</p>
+    </div>
+
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- TODO: replace these placeholders with the Ministry's real details before launch -->
+    <div class="footer-box">
+      <h4>Contact Us</h4>
+      <p>📍 Hargeisa, Somaliland</p>
+      <p>📞 +000 000 000</p>
+      <p>✉ info@somaliland.gov</p>
+    </div>
+
+    <div class="footer-box">
+      <img src="./Flag.webp" class="footer-flag" alt="Flag of Somaliland">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Ministry of Public Services – Republic of Somaliland
+    <br><span>Official Government Website</span>
+  </div>
+</footer>
+
+<script src="./api.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
