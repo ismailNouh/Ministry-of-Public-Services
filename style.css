@@ -189,7 +189,7 @@ body{
 @media(max-width:768px){
 
   .menu-toggle{
-    display:none;
+    display:flex;
   }
 
   .nav-links{
@@ -213,7 +213,7 @@ body{
   }
 
   .nav-links.open{
-    max-height:300px;
+    max-height:420px;
   }
 }
 .video-grid{
@@ -769,4 +769,39 @@ body{
 
 .gallery-grid img:hover{
   transform:scale(1.05);
+}
+
+/* ================= DEMO NOTICE ================= */
+.demo-notice{
+  background:#ffd700;
+  color:#0a2a43;
+  text-align:center;
+  padding:12px 20px;
+  font-size:15px;
+  line-height:1.5;
+}
+
+/* Placeholder media (no real photos or videos) */
+.placeholder-tile{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:200px;
+  border:2px dashed #9aa9b8;
+  border-radius:14px;
+  background:#e9eef3;
+  color:#3f5468;
+  font-weight:600;
+}
+
+/* One column for the About section on small screens */
+@media(max-width:900px){
+  .about-content{
+    grid-template-columns:1fr;
+  }
+
+  /* The arrow overlapped the hero text on small screens */
+  .scroll-down{
+    display:none;
+  }
 }
